@@ -1,0 +1,2 @@
+# nanya
+gpt tumkur
